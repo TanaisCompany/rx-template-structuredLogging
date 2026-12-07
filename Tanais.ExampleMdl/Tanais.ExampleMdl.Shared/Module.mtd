@@ -112,7 +112,7 @@
         {
           "Name": "documents",
           "ParameterType": "global::System.Linq.IQueryable<global::Sungero.RecordManagement.IOrderBase>",
-          "ParameterTypeFullName": "System.Linq.IQueryable"
+          "ParameterTypeFullName": "System.Linq.IQueryable`1[[Sungero.RecordManagement.IOrderBase, Sungero.Domain.Interfaces]]"
         },
         {
           "Name": "releasingReservedNumberDate",
@@ -129,7 +129,7 @@
         {
           "Name": "documents",
           "ParameterType": "global::System.Linq.IQueryable<global::Sungero.RecordManagement.IOrderBase>",
-          "ParameterTypeFullName": "System.Linq.IQueryable"
+          "ParameterTypeFullName": "System.Linq.IQueryable`1[[Sungero.RecordManagement.IOrderBase, Sungero.Domain.Interfaces]]"
         },
         {
           "Name": "aboutDeadlineReservedNumberDate",
@@ -161,7 +161,7 @@
         {
           "Name": "DepartmentId",
           "ParameterType": "global::System.Nullable<global::System.Int64>",
-          "ParameterTypeFullName": "System.Nullable"
+          "ParameterTypeFullName": "System.Nullable`1[[System.Int64]]"
         },
         {
           "Name": "Status",

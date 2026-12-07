@@ -33,9 +33,11 @@
   "IsolatedNamespace": "Tanais.StructuredLoggingSolution.Isolated",
   "IsVisible": false,
   "OrderedSpecialFolders": [],
+  "OverrideSuffix": "Tanais",
   "PublicStructures": [],
   "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "ResourceInterfaceNamespace": "Tanais.StructuredLoggingSolution",
+  "ResourcesKeys": [],
   "ServerAssemblyName": "Tanais.StructuredLoggingSolution.Server",
   "ServerNamespace": "Tanais.StructuredLoggingSolution.Server",
   "SharedAssemblyName": "Tanais.StructuredLoggingSolution.Shared",
@@ -46,7 +48,7 @@
   "Versions": [
     {
       "Type": "SolutionMetadata",
-      "Number": 12
+      "Number": 13
     },
     {
       "Type": "ModuleMetadata",
