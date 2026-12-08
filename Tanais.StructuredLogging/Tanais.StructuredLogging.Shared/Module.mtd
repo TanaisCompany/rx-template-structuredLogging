@@ -222,6 +222,7 @@
   "PublicStructures": [],
   "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "ResourceInterfaceNamespace": "Tanais.StructuredLogging",
+  "ResourcesKeys": [],
   "ServerAssemblyName": "Tanais.StructuredLogging.Server",
   "ServerNamespace": "Tanais.StructuredLogging.Server",
   "SharedAssemblyName": "Tanais.StructuredLogging.Shared",
